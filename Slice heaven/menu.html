@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu | Slice Heaven</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .menu-hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('http://static.photos/food/1200x630/4');
+            background-size: cover;
+            background-position: center;
+        }
+        .menu-category.active {
+            background-color: #dc2626;
+            color: white;
+        }
+        .pizza-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <i data-feather="pizza" class="text-red-600"></i>
+                    <span class="text-xl font-bold text-gray-800">Slice Heaven</span>
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-800 hover:text-red-600">Home</a>
+                    <a href="about.html" class="text-gray-800 hover:text-red-600">About</a>
+                    <a href="menu.html" class="text-red-600 font-medium">Menu</a>
+                    <a href="order.html" class="text-gray-800 hover:text-red-600">Order</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-gray-800 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <a href="index.html" class="block py-2 text-gray-800">Home</a>
+                <a href="about.html" class="block py-2 text-gray-800">About</a>
+                <a href="menu.html" class="block py-2 text-red-600">Menu</a>
+                <a href="order.html" class="block py-2 text-gray-800">Order</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="menu-hero text-white py-32">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl font-bold mb-6" data-aos="fade-up">Our Menu</h1>
+            <p class="text-xl mb-8 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Authentic Italian pizza with premium ingredients and creative flair</p>
+        </div>
+    </section>
+
+    <!-- Menu Navigation -->
+    <section class="py-8 bg-white sticky top-16 z-40 shadow-sm">
+        <div class="container mx-auto px-6">
+            <div class="flex overflow-x-auto space-x-2 pb-2 scrollbar-hide">
+                <button class="menu-category px-4 py-2 rounded-full font-medium whitespace-nowrap active" data-category="all">All Pizzas</button>
+                <button class="menu-category px-4 py-2 rounded-full font-medium whitespace-nowrap bg-gray-100 hover:bg-gray-200" data-category="classic">Classic</button>
+                <button class="menu-category px-4 py-2 rounded-full font-medium whitespace-nowrap bg-gray-100 hover:bg-gray-200" data-category="specialty">Specialty</button>
+                <button class="menu-category px-4 py-2 rounded-full font-medium whitespace-nowrap bg-gray-100 hover:bg-gray-200" data-category="vegetarian">Vegetarian</button>
+                <button class="menu-category px-4 py-2 rounded-full font-medium whitespace-nowrap bg-gray-100 hover:bg-gray-200" data-category="spicy">Spicy</button>
+                <button class="menu-category px-4 py-2 rounded-full font-medium whitespace-nowrap bg-gray-100 hover:bg-gray-200" data-category="seasonal">Seasonal</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Items -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <!-- Classic Pizzas -->
+            <div class="mb-16" id="classic">
+                <h2 class="text-3xl font-bold mb-8 border-b pb-2" data-aos="fade-up">Classic Pizzas</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Pizza 1 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-category="classic">
+                        <img src="http://static.photos/food/640x360/5" alt="Margherita" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Margherita</h3>
+                                <span class="text-red-600 font-bold">$14.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">San Marzano tomato sauce, fresh mozzarella, basil, and extra virgin olive oil</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 850 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pizza 2 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="100" data-category="classic">
+                        <img src="http://static.photos/food/640x360/6" alt="Pepperoni" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Pepperoni</h3>
+                                <span class="text-red-600 font-bold">$16.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">Tomato sauce, mozzarella, and generous amounts of spicy pepperoni</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 920 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pizza 3 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="200" data-category="classic">
+                        <img src="http://static.photos/food/640x360/7" alt="Quattro Formaggi" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Quattro Formaggi</h3>
+                                <span class="text-red-600 font-bold">$17.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">Four cheese blend: mozzarella, gorgonzola, parmesan, and fontina</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 950 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Specialty Pizzas -->
+            <div class="mb-16" id="specialty">
+                <h2 class="text-3xl font-bold mb-8 border-b pb-2" data-aos="fade-up">Specialty Pizzas</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Pizza 1 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-category="specialty">
+                        <img src="http://static.photos/food/640x360/8" alt="Truffle Delight" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Truffle Delight</h3>
+                                <span class="text-red-600 font-bold">$18.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">Wild mushrooms, truffle oil, mozzarella, and fresh arugula</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 880 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pizza 2 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="100" data-category="specialty">
+                        <img src="http://static.photos/food/640x360/9" alt="Prosciutto e Rucola" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Prosciutto e Rucola</h3>
+                                <span class="text-red-600 font-bold">$19.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">Thinly sliced prosciutto, arugula, shaved parmesan, and olive oil</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 900 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pizza 3 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="200" data-category="specialty">
+                        <img src="http://static.photos/food/640x360/10" alt="Mediterranean" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Mediterranean</h3>
+                                <span class="text-red-600 font-bold">$17.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">Artichokes, kalamata olives, feta cheese, and sun-dried tomatoes</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 870 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Vegetarian Pizzas -->
+            <div class="mb-16" id="vegetarian">
+                <h2 class="text-3xl font-bold mb-8 border-b pb-2" data-aos="fade-up">Vegetarian Pizzas</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Pizza 1 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-category="vegetarian">
+                        <img src="http://static.photos/food/640x360/11" alt="Veggie Supreme" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Veggie Supreme</h3>
+                                <span class="text-red-600 font-bold">$16.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">Bell peppers, mushrooms, red onions, olives, and mozzarella</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 820 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pizza 2 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="100" data-category="vegetarian">
+                        <img src="http://static.photos/food/640x360/12" alt="Caprese" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Caprese</h3>
+                                <span class="text-red-600 font-bold">$15.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">Fresh mozzarella, tomatoes, basil, and balsamic glaze</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 800 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pizza 3 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="200" data-category="vegetarian">
+                        <img src="http://static.photos/food/640x360/13" alt="Pesto Primavera" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Pesto Primavera</h3>
+                                <span class="text-red-600 font-bold">$17.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">Basil pesto, zucchini, cherry tomatoes, and goat cheese</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 850 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Spicy Pizzas -->
+            <div class="mb-16" id="spicy">
+                <h2 class="text-3xl font-bold mb-8 border-b pb-2" data-aos="fade-up">Spicy Pizzas</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Pizza 1 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-category="spicy">
+                        <img src="http://static.photos/food/640x360/14" alt="Spicy Diavola" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Spicy Diavola</h3>
+                                <span class="text-red-600 font-bold">$16.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">Spicy salami, roasted peppers, chili flakes, and mozzarella</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 920 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pizza 2 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="100" data-category="spicy">
+                        <img src="http://static.photos/food/640x360/15" alt="Hot Honey Pepperoni" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Hot Honey Pepperoni</h3>
+                                <span class="text-red-600 font-bold">$17.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">Double pepperoni, spicy honey drizzle, and mozzarella</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 950 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pizza 3 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="200" data-category="spicy">
+                        <img src="http://static.photos/food/640x360/16" alt="Jalapeño Popper" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Jalapeño Popper</h3>
+                                <span class="text-red-600 font-bold">$16.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">Cream cheese, jalapeños, bacon bits, and cheddar blend</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 980 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Seasonal Pizzas -->
+            <div id="seasonal">
+                <h2 class="text-3xl font-bold mb-8 border-b pb-2" data-aos="fade-up">Seasonal Specials</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Pizza 1 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-category="seasonal">
+                        <img src="http://static.photos/food/640x360/17" alt="Autumn Harvest" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Autumn Harvest</h3>
+                                <span class="text-red-600 font-bold">$18.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">Butternut squash, sage, caramelized onions, and gorgonzola</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 860 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pizza 2 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="100" data-category="seasonal">
+                        <img src="http://static.photos/food/640x360/18" alt="Summer Garden" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Summer Garden</h3>
+                                <span class="text-red-600 font-bold">$17.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">Heirloom tomatoes, fresh corn, zucchini, and ricotta</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 830 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pizza 3 -->
+                    <div class="pizza-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="200" data-category="seasonal">
+                        <img src="http://static.photos/food/640x360/19" alt="Winter Truffle" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold">Winter Truffle</h3>
+                                <span class="text-red-600 font-bold">$19.99</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">Black truffle paste, wild mushrooms, fontina, and thyme</p>
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                                <span>12" | 890 cal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sides & Drinks -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Sides & Drinks</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Sides -->
+                <div data-aos="fade-up">
+                    <h3 class="text-2xl font-bold mb-6 border-b pb-2">Sides</h3>
+                    <div class="space-y-6">
+                        <div class="flex justify-between">
+                            <div>
+                                <h4 class="font-bold">Garlic Knots</h4>
+                                <p class="text-gray-600 text-sm">Fresh baked dough knots with garlic butter</p>
+                            </div>
+                            <span class="font-bold">$5.99</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <div>
+                                <h4 class="font-bold">Caprese Salad</h4>
+                                <p class="text-gray-600 text-sm">Fresh mozzarella, tomatoes, and basil</p>
+                            </div>
+                            <span class="font-bold">$8.99</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <div>
+                                <h4 class="font-bold">Truffle Fries</h4>
+                                <p class="text-gray-600 text-sm">Crispy fries with truffle oil and parmesan</p>
+                            </div>
+                            <span class="font-bold">$7.99</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Drinks -->
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-2xl font-bold mb-6 border-b pb-2">Drinks</h3>
+                    <div class="space-y-6">
+                        <div class="flex justify-between">
+                            <div>
+                                <h4 class="font-bold">Italian Sodas</h4>
+                                <p class="text-gray-600 text-sm">Various flavors available</p>
+                            </div>
+                            <span class="font-bold">$3.99</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <div>
+                                <h4 class="font-bold">Craft Beer</h4>
+                                <p class="text-gray-600 text-sm">Local and Italian selections</p>
+                            </div>
+                            <span class="font-bold">$6.99</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <div>
+                                <h4 class="font-bold">Wine Selection</h4>
+                                <p class="text-gray-600 text-sm">Glass of house red or white</p>
+                            </div>
+                            <span class="font-bold">$8.99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-red-600 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-6" data-aos="fade-up">Ready to Order?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Our authentic Italian pizza is just a click away</p>
+            <a href="order.html" class="inline-block bg-white hover:bg-gray-100 text-red-600 px-8 py-3 rounded-full font-medium transition duration-300" data-aos="fade-up" data-aos-delay="200">Order Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Slice Heaven</h3>
+                    <p class="text-gray-400">Artisanal pizza crafted with passion since 2010.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white">About</a></li>
+                        <li><a href="menu.html" class="text-gray-400 hover:text-white">Menu</a></li>
+                        <li><a href="order.html" class="text-gray-400 hover:text-white">Order</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center"><i data-feather="map-pin" class="mr-2"></i> 123 Pizza St, Naples</li>
+                        <li class="flex items-center"><i data-feather="phone" class="mr-2"></i> (555) 123-4567</li>
+                        <li class="flex items-center"><i data-feather="mail" class="mr-2"></i> hello@sliceheaven.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Hours</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Mon-Thu: 11am - 10pm</li>
+                        <li>Fri-Sat: 11am - 11pm</li>
+                        <li>Sun: 12pm - 9pm</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2023 Slice Heaven. All rights reserved.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-feather="facebook"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-feather="instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-feather="twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Menu category filtering
+        const categoryButtons = document.querySelectorAll('.menu-category');
+        const pizzaCards = document.querySelectorAll('.pizza-card');
+        
+        categoryButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Update active button
+                categoryButtons.forEach(btn => {
+                    btn.classList.remove('active', 'text-white');
+                    btn.classList.add('bg-gray-100', 'hover:bg-gray-200');
+                });
+                button.classList.add('active', 'text-white');
+                button.classList.remove('bg-gray-100', 'hover:bg-gray-200');
+                
+                // Filter pizzas
+                const category = button.dataset.category;
+                pizzaCards.forEach(card => {
+                    if (category === 'all' || card.dataset.category === category) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Initialize AOS and Feather Icons
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 800,
+                easing: 'ease-in-out',
+                once: true
+            });
+            feather.replace();
+        });
+    </script>
+</body>
+</html>

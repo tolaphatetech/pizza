@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story | Slice Heaven</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .about-hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('http://static.photos/restaurant/1200x630/2');
+            background-size: cover;
+            background-position: center;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -38px;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: #dc2626;
+            border: 4px solid #fecaca;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <i data-feather="pizza" class="text-red-600"></i>
+                    <span class="text-xl font-bold text-gray-800">Slice Heaven</span>
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-800 hover:text-red-600">Home</a>
+                    <a href="about.html" class="text-red-600 font-medium">About</a>
+                    <a href="menu.html" class="text-gray-800 hover:text-red-600">Menu</a>
+                    <a href="order.html" class="text-gray-800 hover:text-red-600">Order</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-gray-800 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <a href="index.html" class="block py-2 text-gray-800">Home</a>
+                <a href="about.html" class="block py-2 text-red-600">About</a>
+                <a href="menu.html" class="block py-2 text-gray-800">Menu</a>
+                <a href="order.html" class="block py-2 text-gray-800">Order</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="about-hero text-white py-32">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl font-bold mb-6" data-aos="fade-up">Our Story</h1>
+            <p class="text-xl mb-8 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">From a small family recipe to a beloved neighborhood institution</p>
+        </div>
+    </section>
+
+    <!-- Our Journey -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Our Journey</h2>
+                
+                <div class="relative pl-12">
+                    <!-- Timeline line -->
+                    <div class="absolute left-8 top-0 bottom-0 w-1 bg-red-100"></div>
+                    
+                    <!-- Timeline item 1 -->
+                    <div class="relative mb-12 timeline-item" data-aos="fade-up">
+                        <h3 class="text-xl font-bold mb-2">2010: The Beginning</h3>
+                        <p class="text-gray-700">Marco Bianchi, a third-generation pizzaiolo from Naples, opens the first Slice Heaven as a small food truck with just three pizza varieties. The authentic flavors quickly gain a loyal following.</p>
+                    </div>
+                    
+                    <!-- Timeline item 2 -->
+                    <div class="relative mb-12 timeline-item" data-aos="fade-up" data-aos-delay="100">
+                        <h3 class="text-xl font-bold mb-2">2013: First Brick-and-Mortar</h3>
+                        <p class="text-gray-700">After three years of success, we open our first restaurant location with a custom-built wood-fired oven imported from Italy. Our menu expands to include 12 signature pizzas.</p>
+                    </div>
+                    
+                    <!-- Timeline item 3 -->
+                    <div class="relative mb-12 timeline-item" data-aos="fade-up" data-aos-delay="200">
+                        <h3 class="text-xl font-bold mb-2">2016: Recognition</h3>
+                        <p class="text-gray-700">Slice Heaven is awarded "Best Pizza in the City" by Food & Wine Magazine. We begin sourcing organic ingredients from local farms while maintaining our Italian imports for authenticity.</p>
+                    </div>
+                    
+                    <!-- Timeline item 4 -->
+                    <div class="relative mb-12 timeline-item" data-aos="fade-up" data-aos-delay="300">
+                        <h3 class="text-xl font-bold mb-2">2020: Pandemic Pivot</h3>
+                        <p class="text-gray-700">Despite challenges, we adapt with contactless delivery and outdoor dining. Our community support initiatives provide free meals to frontline workers, strengthening neighborhood bonds.</p>
+                    </div>
+                    
+                    <!-- Timeline item 5 -->
+                    <div class="relative timeline-item" data-aos="fade-up" data-aos-delay="400">
+                        <h3 class="text-xl font-bold mb-2">2023: Today</h3>
+                        <p class="text-gray-700">Now with three locations and a dedicated team of 50, we remain committed to our original mission: crafting perfect pizza with passion, quality ingredients, and authentic techniques.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Meet Our Team</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Team Member 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/people/640x360/1" alt="Marco Bianchi" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1">Marco Bianchi</h3>
+                        <p class="text-red-600 mb-3">Founder & Head Pizzaiolo</p>
+                        <p class="text-gray-700">Born in Naples, Marco brings 25 years of pizza-making expertise and a passion for authentic flavors.</p>
+                    </div>
+                </div>
+                
+                <!-- Team Member 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/people/640x360/2" alt="Sophia Rossi" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1">Sophia Rossi</h3>
+                        <p class="text-red-600 mb-3">Executive Chef</p>
+                        <p class="text-gray-700">With Michelin-star experience, Sophia elevates our menu with creative seasonal specials.</p>
+                    </div>
+                </div>
+                
+                <!-- Team Member 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md" data-aos="fade-up" data-aos-delay="300">
+                    <img src="http://static.photos/people/640x360/3" alt="Carlos Mendez" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1">Carlos Mendez</h3>
+                        <p class="text-red-600 mb-3">Dough Master</p>
+                        <p class="text-gray-700">Carlos oversees our 72-hour fermentation process, ensuring perfect crust every time.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Our Values</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Value 1 -->
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-red-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="heart" class="text-red-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Passion</h3>
+                    <p class="text-gray-700">We pour our hearts into every pizza, honoring traditional techniques while embracing innovation.</p>
+                </div>
+                
+                <!-- Value 2 -->
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-red-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="award" class="text-red-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Quality</h3>
+                    <p class="text-gray-700">Only the finest ingredients make it to your pizza, from San Marzano tomatoes to fresh mozzarella.</p>
+                </div>
+                
+                <!-- Value 3 -->
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-red-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="users" class="text-red-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Community</h3>
+                    <p class="text-gray-700">We're more than a pizzeria - we're a gathering place that nourishes both bodies and connections.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-red-600 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-6" data-aos="fade-up">Taste the Difference</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Experience authentic Italian pizza crafted with generations of expertise.</p>
+            <a href="order.html" class="inline-block bg-white hover:bg-gray-100 text-red-600 px-8 py-3 rounded-full font-medium transition duration-300" data-aos="fade-up" data-aos-delay="200">Order Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Slice Heaven</h3>
+                    <p class="text-gray-400">Artisanal pizza crafted with passion since 2010.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white">About</a></li>
+                        <li><a href="menu.html" class="text-gray-400 hover:text-white">Menu</a></li>
+                        <li><a href="order.html" class="text-gray-400 hover:text-white">Order</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center"><i data-feather="map-pin" class="mr-2"></i> 123 Pizza St, Naples</li>
+                        <li class="flex items-center"><i data-feather="phone" class="mr-2"></i> (555) 123-4567</li>
+                        <li class="flex items-center"><i data-feather="mail" class="mr-2"></i> hello@sliceheaven.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Hours</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Mon-Thu: 11am - 10pm</li>
+                        <li>Fri-Sat: 11am - 11pm</li>
+                        <li>Sun: 12pm - 9pm</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2023 Slice Heaven. All rights reserved.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-feather="facebook"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-feather="instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-feather="twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Initialize AOS and Feather Icons
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 800,
+                easing: 'ease-in-out',
+                once: true
+            });
+            feather.replace();
+        });
+    </script>
+</body>
+</html>
